@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3d"><meta name="description" content="Invoice X Pro Business Hub — manage your business presence, listings and website.">
+  <title>Invoice X Pro Business Hub</title><link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./"><span class="brand-mark">X</span><span>INVOICE X PRO<small>BUSINESS HUB</small></span></a><span class="top-note">Build your business presence</span></header>
+  <main class="shell">
+    <section class="hero"><div class="eyebrow">ONE PLACE. MORE POSSIBILITIES.</div><h1>Your business deserves<br><em>a bigger stage.</em></h1><p>Launch your business profile, manage your workspace and prepare your online presence — all from one secure hub.</p><div class="hero-points"><span>✓ Business workspace</span><span>✓ Marketplace-ready</span><span>✓ Website tools</span></div></section>
+    <section class="auth-card" id="auth-card">
+      <div class="tabs"><button class="tab active" data-tab="login">Sign in</button><button class="tab" data-tab="register">Create account</button></div>
+      <div id="notice" class="notice" role="status" aria-live="polite"></div>
+      <form id="login-form" class="auth-form">
+        <h2>Welcome back</h2><p class="muted">Sign in to continue to your business workspace.</p>
+        <label>Email address<input type="email" id="login-email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Password<input type="password" id="login-password" autocomplete="current-password" required minlength="6" placeholder="Your password"></label>
+        <button class="primary" type="submit">Sign in <span>→</span></button>
+        <button class="text-button" type="button" id="forgot-password">Forgot password?</button>
+      </form>
+      <form id="register-form" class="auth-form hidden">
+        <h2>Create your account</h2><p class="muted">Start with one owner account. You can add businesses and staff later.</p>
+        <label>Full name<input type="text" id="reg-name" autocomplete="name" required minlength="2" placeholder="Your full name"></label>
+        <label>Email address<input type="email" id="reg-email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Create password<input type="password" id="reg-password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters"></label>
+        <label class="check"><input type="checkbox" id="terms" required> <span>I agree to the platform terms and privacy notice.</span></label>
+        <button class="primary" type="submit">Create secure account <span>→</span></button>
+      </form>
+      <div class="security"><span>♢</span> Protected sign-in · Email verification required</div>
+    </section>
+    <section class="workspace hidden" id="workspace">
+      <div class="workspace-head"><div><div class="eyebrow">YOUR BUSINESS HUB</div><h2 id="welcome">Welcome</h2><p class="muted">Your workspace is ready to take shape.</p></div><button id="signout" class="outline">Sign out</button></div>
+      <div class="workspace-grid">
+        <article class="panel"><div class="panel-icon">⌂</div><h3>Business workspaces</h3><p class="muted">Create and manage separate spaces for each business you own.</p><button class="primary compact" id="new-business">Create a business <span>＋</span></button><div id="business-list" class="business-list"></div></article>
+        <article class="panel"><div class="panel-icon">✦</div><h3>Website builder</h3><p class="muted">Your website tools will be unlocked from each business workspace.</p><span class="status">Coming in the next build stage</span></article>
+        <article class="panel"><div class="panel-icon">◎</div><h3>Marketplace</h3><p class="muted">Prepare product and service listings for review before publication.</p><span class="status">Business profile foundation</span></article>
+      </div>
+    </section>
+  </main>
+  <dialog id="business-dialog"><form method="dialog" id="business-form"><button class="dialog-close" value="cancel" aria-label="Close">×</button><div class="eyebrow">NEW WORKSPACE</div><h2>Create a business</h2><p class="muted">You can create more than one business under your owner account.</p>
+    <label>Business name<input id="business-name" required minlength="2" maxlength="100" placeholder="e.g. Bright Future Stores"></label>
+    <label>Business category<select id="business-category" required><option value="">Choose category</option><option>Retail & Shopping</option><option>Food & Hospitality</option><option>Professional Services</option><option>Education & Training</option><option>Health & Wellness</option><option>Technology</option><option>Manufacturing</option><option>Construction & Real Estate</option><option>Beauty & Lifestyle</option><option>Transport & Logistics</option><option>Agriculture</option><option>Arts & Entertainment</option><option>Other</option></select></label>
+    <label>Business status<select id="business-status"><option value="registered">Registered business</option><option value="unregistered">Not yet registered</option></select></label>
+    <label>State in Nigeria<input id="business-state" required placeholder="e.g. Abia"></label>
+    <label>Contact phone<input id="business-phone" type="tel" required placeholder="+234..."></label>
+    <button class="primary" type="submit">Create workspace <span>→</span></button>
+  </form></dialog>
+  <footer>© <span id="year"></span> Invoice X Pro · Business Hub <span>Built for Nigerian businesses</span></footer>
+  <script type="module" src="./js/app.js"></script>
+</body></html>
