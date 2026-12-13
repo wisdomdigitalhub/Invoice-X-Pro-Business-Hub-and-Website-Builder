@@ -1,0 +1,7 @@
+name = "invoice-x-pro-business-hub-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "invoice-x-pro-technology-rrm"
+ALLOWED_ORIGINS = "https://YOUR-GITHUB-USERNAME.github.io"
